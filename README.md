@@ -1,4 +1,4 @@
-<h1 align="center">Hai, saya [Nama Kamu] 👋</h1>
+<h1 align="center">Hai, saya Theodore Rafael Titahena 👋</h1>
 
 <p align="center">
   <i>Calon SOC Analyst yang sedang membangun fondasi di pemrograman dan keamanan siber 🛡️</i>
@@ -12,7 +12,7 @@
 - 🌱 Sedang belajar dasar-dasar pemrograman dan konsep keamanan jaringan
 - 🔍 Tertarik pada monitoring, analisis log, dan deteksi insiden keamanan
 - 📍 Berdomisili di Indonesia 🇮🇩
-- 📫 Hubungi saya: [email-kamu@example.com](mailto:email-kamu@example.com)
+- 📫 Hubungi saya: [email-theorafaeltitahena@gmail.com](mailto:email-theorafaeltitahena@gmail.com)
 
 ## 🛠️ Skill yang Saya Pelajari
 
