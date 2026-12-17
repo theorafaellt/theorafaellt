@@ -52,10 +52,10 @@
 ## 🎓 Target Saya
 
 - [ ] Memperkuat dasar jaringan dan sistem operasi
-- [ ] Belajar tools SOC (misalnya Wazuh, Splunk, atau ELK Stack)
+- [ ] Belajar tools SOC
 - [ ] Latihan di platform seperti TryHackMe (jalur SOC Level 1) dan LetsDefend
 - [ ] Mengerjakan proyek kecil berbasis Golang
-- [ ] Mengambil sertifikasi dasar (misalnya CompTIA Security+ atau yang setara)
+- [ ] Mengambil sertifikasi dasar
 
 ---
 
